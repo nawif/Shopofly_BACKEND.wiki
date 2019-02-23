@@ -3,7 +3,7 @@
 ### Headers: Authorization
 ### HTTP Method: GET
 ### Returned Body:
-> [
+ [
     {
         "id": 1,
         "user_id": 17,
